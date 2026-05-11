@@ -1,12 +1,12 @@
 # Backend
 
 ### nuget consolba
-'''cs
+```cs
 Add-Migration InitialCreate
 Update-Database
-'''
+```
 ### models
-<p>
+```cs
   // Series.cs
 public class Series
 {
@@ -27,10 +27,10 @@ public class Episode
     public int SeriesId { get; set; }
     public Series Series { get; set; }
 }
-</p>
+```
 
 ### dtok
-<p>
+```cs
   // SeriesDto.cs
 public class SeriesDto
 {
@@ -49,10 +49,10 @@ public class EpisodeDto
     public int Duration { get; set; }
     public int EpisodeNumber { get; set; }
 }
-</p>
+```
 
 ### dbcontext
-<p>
+```cs
   public class AppDbContext : DbContext
 {
     public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
@@ -67,10 +67,10 @@ public class EpisodeDto
             .OnDelete(DeleteBehavior.Cascade); // törléskor epizódok is törlődnek
     }
 }
-</p>
+```
 
 ### methodusok
-<p>
+```cs
 
 [Route("api/[controller]")]
 [ApiController]
@@ -216,4 +216,4 @@ public class SeriesController : ControllerBase
         return NoContent();
     }
 }
-</p>
+```
