@@ -1,11 +1,10 @@
 # Backend
 
 ### nuget consolba
-<p>
+'''cs
 Add-Migration InitialCreate
 Update-Database
-</p>
-
+'''
 ### models
 <p>
   // Series.cs
